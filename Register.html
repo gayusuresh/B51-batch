@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegisterApp</title>
+    <style>
+        table{
+            width:500px;
+            height: 400px;
+            background-color:burlywood;
+            margin: auto;
+            
+        }
+        tr td{
+            padding: 20px;
+        }
+        input[type="submit"],input[type="reset"]
+        {
+            margin-left: 90px;
+        }
+    </style>
+</head>
+<body>
+    
+    <form action="success.html">
+        <h1 style="text-align: center;">Registration Form</h1>
+        <table border="1">
+            <tr>
+        <td><label>FName</label></td>
+        <td><input type="text" pattern="[A-Z]{7}" placeholder="Fname" name="FName" value="" required/>
+       </td> </tr>
+       <tr>
+        <td> <label>Address</label></td> 
+       <td>  <textarea required>CBE</textarea></td>
+         </tr>
+         <tr>
+         <td><label>Gender</label></td>
+        <td> <input type="radio" name="Gender" value="Female">Female
+        <input type="radio" name="Gender" value="male">male
+      </td>  </tr>
+      <tr>
+        <td>
+        <label>Language</label></td>
+     <td> <input type="checkbox" name="lanaguage" value="English">English
+            <input type="checkbox" name="lanaguage" value="Tamil">Tamil
+      <input type="checkbox" name="lanaguage" value="Hindi">Hindi
+    </td>  </tr>
+     <tr> <td><label>Qualification</label></td>
+    <td><select>
+        <option>B.sc</option>
+        <option>M.sc</option>
+        <option>BE</option>
+        <option>ME</option>
+</select>
+</td> </tr>
+<tr>
+    <td>
+<label>Mobilenumber</label>
+</td>
+<td><input type="text" placeholder="mobilenumber" name="Mobilenumber" value="" required/>
+</td></tr>
+
+<tr>
+    <td>
+<label>Email</label></td>
+<td><input type="email" name="Email" value=""/></td>
+</tr>
+<tr>
+    <td>
+<label>Dob</label></td>
+<td><input type="Date" name="Date" value=""/></td>
+</tr>
+<tr>
+    <td colspan="2">
+<input type="submit" value="Register"/>
+<input type="reset" value="Clear"/>
+</td></tr>
+</table>
+    </form>
+</body>
+</html>
