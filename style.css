@@ -1,0 +1,56 @@
+div{
+
+    background-color: cadetblue;
+}
+    
+    @media (min-width:300px) and (max-width:400px)
+ {
+    .windows{
+        display: block;
+        background-color: chartreuse;
+        font-size: 2em;
+        text-align: center;
+    }
+    
+}
+@media (min-width:400px) and (max-width:500px)
+ {
+    .Linux{
+        display: block;
+        background-color: rgb(0, 68, 255);
+         font-size: 2em;
+        text-align: center;
+    }
+    
+}
+@media (min-width:500px) and (max-width:600px)
+ {
+    .Ubundu{
+        display: block;
+        background-color: rgb(255, 0, 234);
+         font-size: 2em;
+        text-align: center;
+    }
+    
+}
+
+@media (min-width:600px) and (max-width:700px)
+ {
+    .Mac{
+        display: block;
+        background-color: rgb(255, 72, 0);
+         font-size: 2em;
+        text-align: center;
+    }
+    
+}
+@media (min-width:700px) and (max-width:1000px)
+ {
+    .Apple{
+        display: block;
+        background-color: rgb(213, 211, 69);
+         font-size: 2em;
+        text-align: center;
+    }
+    
+}
